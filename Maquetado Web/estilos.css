@@ -1,0 +1,159 @@
+@font-face{
+	font-family:"Silly Summer";
+	src:url("fuentes/Silly Summer.ttf");
+}
+@font-face{
+	font-family:"Coolvetica";
+	src:url("fuentes/Coolvetica Rg.otf");
+}
+@font-face{
+	font-family:"Arial Narrow 7";
+	src:url("fuentes/arial_narrow_7.ttf");
+}
+nav{
+	display:flex;
+	width:70%;
+	height:60px;
+	justify-content:space-around;
+	align-items:center;
+}
+main{
+	width:100%;
+	height:auto;
+	display:flex;
+	align-items:center;
+	justify-content:center;
+}
+a:link, a:visited{
+	display:flex;
+	justify-content:space-around;
+	align-items:center;
+	text-decoration:none;
+	font-weight:bold;
+	color:black;
+	transition:all 0.5s;/*cambia las propiedades a las del a:hover en medio segundo*/
+	padding:1%;
+	background-color:white;
+	border-radius:30px;
+	font-family:"Coolvetica";
+	letter-spacing:2px;
+}
+a:hover{
+	background-color:transparent;/*transparente*/
+	color:white;
+	font-size:20px;
+	box-shadow:2px 2px 2px black;
+}
+h1{
+	font-family:"Silly Summer";
+	text-align:center;
+}
+p{
+	padding:2%;
+}
+img{
+	width:80%;
+	height:auto;
+}
+.texto{
+	width:60%;
+	height:100%;
+}
+	.logo2{
+		width:10%;
+		height:auto;
+	}
+.foto{
+	width:40%;
+	height:100%;
+	display:flex;
+	align-items:center;
+	justify-content:center;
+}
+.textofooter{
+	font-size:12px;
+	color:white;
+	font-family:"Arial Narrow 7";
+	letter-spacing:2px;
+}
+.social{
+	width:20%;
+	height:auto;
+	display:flex;
+}
+header{
+	background-color:#3d4f63;
+	display:flex;
+	width:100%;
+	height:auto;
+	align-items:center;
+	justify-content:space-around;
+}
+main{
+	display:flex;
+	width:100%;
+	height:auto;
+}
+footer{
+	background-color:#3d4f63;
+	display:flex;
+	width:100%;
+	height:auto;
+	align-items:center;
+	justify-content:space-around;
+}
+/*mediaqueries*/
+@media screen and (max-width:800px)/*si la pagina se carga en una pantalla de HASTA 800 px de ancho*/
+{
+	main{
+		flex-direction:column;
+		align-items:center;
+	}
+	.texto{
+		width:95%;
+	}
+	.foto{
+		width:50%;
+		padding:2%;
+	}
+	header{
+		flex-direction:column;
+	}
+	.logo{
+		width:25%;
+		padding-top:2%;
+	}
+	nav{
+		flex-direction:column;
+		align-items:center;
+		width:80%;
+		height:auto;
+	}
+	nav a:link{
+		width:80%;
+		height:auto;
+		margin:2%;
+	}
+	footer{
+		flex-direction:column;
+		align-items:center;
+	}
+	.logo2{
+		width:25%;
+	}
+	.contacto{
+		width:90%;
+	}
+	p{
+		font-size:20px;
+	}
+	.textofooter{
+		text-align:center;
+		font-size:25px;
+	}
+	.social{
+		width:90%;
+		justify-content:space-around;
+		padding-bottom:2%;
+	}
+}
